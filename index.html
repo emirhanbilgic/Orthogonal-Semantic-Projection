@@ -156,10 +156,27 @@
       background: var(--blue-d)
     }
 
+    .btn.light {
+      background: var(--card);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+
+    .btn.light:hover {
+      background: #fff;
+      border-color: var(--blue)
+    }
+
     .btn svg {
       width: 18px;
       height: 18px;
       fill: currentColor
+    }
+
+    .btn img.logo {
+      height: 18px;
+      width: auto;
+      display: block
     }
 
     /* Video */
@@ -368,6 +385,15 @@
           </svg>
           Code
         </a>
+        <a class="btn light" href="https://huggingface.co/spaces/emirhanbilgic/orthogonal-semantic-projection"
+          target="_blank" rel="noopener">
+          <img class="logo" src="static/huggingface-logo.png" alt="Hugging Face" />
+          Demo
+        </a>
+        <a class="btn light" href="https://www.youtube.com/watch?v=2eAH0US2RG4" target="_blank" rel="noopener">
+          <img class="logo" src="static/youtube_logo.png" alt="YouTube" />
+          Video
+        </a>
       </div>
     </div>
   </header>
@@ -490,7 +516,10 @@
       <p>
         <a href="https://arxiv.org/abs/2606.14758" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
         <a href="https://github.com/emirhanbilgic/Orthogonal-Semantic-Projection" target="_blank"
-          rel="noopener">Code</a>
+          rel="noopener">Code</a> &nbsp;·&nbsp;
+        <a href="https://huggingface.co/spaces/emirhanbilgic/orthogonal-semantic-projection" target="_blank"
+          rel="noopener">Demo</a> &nbsp;·&nbsp;
+        <a href="https://www.youtube.com/watch?v=2eAH0US2RG4" target="_blank" rel="noopener">Video</a>
       </p>
       <p>&copy; 2026 The Authors. Page template is free to reuse.</p>
     </div>
